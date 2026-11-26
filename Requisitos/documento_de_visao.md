@@ -210,6 +210,12 @@ Na versão atual, o HORIZON será desenvolvido exclusivamente como uma aplicaç�
 - **Frequência:** Média
 - **Valor:** Médio
 
+ #### F6.3 Envio de Mensagens à DRI
+- **Descrição:** Permite à DRI consultar e responder às mensagens enviadas pelos estudantes por meio da plataforma, mantendo o histórico das interações.
+- **Atores:** DRI
+- **Frequência:** Média
+- **Valor:** Médio
+
 ---
 
 ## 8. Limites do Escopo
