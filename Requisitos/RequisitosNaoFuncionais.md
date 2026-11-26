@@ -6,19 +6,19 @@
 - **Frequência:** Sempre
 - **Valor:** Alto
 
-#### 3. Plataforma Web
+#### 2. Plataforma Web
 - **Descrição:** O HORIZON deverá ser desenvolvido exclusivamente como uma aplicação web, acessível por meio de navegadores. O desenvolvimento de aplicativos nativos para dispositivos Android e iOS não faz parte do escopo da versão atual.
 - **Atores:** Todos
 - **Frequência:** Sempre
 - **Valor:** Alto
 
-#### 4. Desempenho do Sistema
+#### 3. Desempenho do Sistema
 - **Descrição:** O feed e as buscas de editais devem carregar em até 2 segundos, mesmo em períodos de pico de inscrições.
 - **Atores:** Todos
 - **Frequência:** Sempre
 - **Valor:** Alto
 
-#### 5. Segurança e Privacidade de Dados (LGPD)
+#### 4. Segurança e Privacidade de Dados (LGPD)
 - **Descrição:** Proteção rigorosa de dados pessoais e históricos acadêmicos dos estudantes armazenados na plataforma.
 - **Atores:** Administração de TI
 - **Frequência:** Sempre
