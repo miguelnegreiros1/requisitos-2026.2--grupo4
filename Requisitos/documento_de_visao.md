@@ -1,3 +1,4 @@
+
 # Visão da Demanda (VD)
 
 ## Histórico de Versões
@@ -12,7 +13,7 @@
 
 Definir a proposta de valor e o escopo da **Plataforma de Gestão de Oportunidades Acadêmicas Internacionais "HORIZON"** , detalhando as necessidades dos estudantes de graduação da **UNIFOR** e da Diretoria de Relações Internacionais (DRI), considerando também o papel das universidades estrangeiras parceiras como instituições responsáveis pela disponibilização de oportunidades e definição de seus requisitos específicos.
 <p align="center">
-  <img width="400" height="414" alt="paperclip07-earth-8549451_1280" src="https://github.com/user-attachments/assets/bdb1becb-1da6-4576-be81-7a619ca389f7" />
+  <img width="773" height="210" alt="New Project(1)" src="https://github.com/user-attachments/assets/b1d2ae4e-8a33-4c5a-8b1f-a9e88e5799aa" />
 </p>
 
 ## 2. Proposta de Valor
