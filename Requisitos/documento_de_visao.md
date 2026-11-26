@@ -204,6 +204,12 @@ Na versão atual, o HORIZON será desenvolvido exclusivamente como uma aplicaç�
 - **Frequência:** Alta
 - **Valor:** Médio
 
+#### F6.3 Envio de Mensagens à DRI
+- **Descrição:** Permite ao estudante enviar dúvidas e solicitações diretamente à Diretoria de Relações Internacionais (DRI) por meio de um formulário integrado à plataforma, possibilitando associar a mensagem a uma oportunidade ou candidatura específica.
+- **Atores:** Estudante de Graduação da UNIFOR
+- **Frequência:** Média
+- **Valor:** Médio
+
 ---
 
 ## 8. Limites do Escopo
