@@ -38,6 +38,7 @@ Na versão atual, o HORIZON será desenvolvido exclusivamente como uma aplicaç�
 | Estudantes de Graduação da UNIFOR | Usuário Final   | Buscar oportunidades, verificar elegibilidade, submeter documentação e acompanhar status. | -                       |
 | Universidades Estrangeiras Parceiras | Stakeholder Externo | Disponibilizar vagas, definir requisitos linguísticos e acadêmicos e receber os estudantes selecionados. | Instituições Parceiras  |
 | Coordenadores de Curso       | Stakeholder Indireto | Acompanhar alunos em mobilidade e apoiar equivalências de disciplinas | -                       |
+| Administrador do Sistema | Usuário Administrativo | Gerenciar contas de usuários administrativos, configurar permissões e controlar os acessos à plataforma. | A definir         |
 | Equipe de TI / Desenvolvimento | Desenvolvimento | Desenvolver, implantar e manter a infraestrutura técnica do sistema | Miguel Rodrigues         |
 
 ## 5. Personas
@@ -49,6 +50,10 @@ Na versão atual, o HORIZON será desenvolvido exclusivamente como uma aplicaç�
 ### 5.2. Gestor do Núcleo de Estratégias Internacionais (Ex: Maria do DRI)
 - **Descrição:** Servidora responsável por gerenciar as parcerias internacionais e divulgar os editais de bolsas da UNIFOR.
 - **Objetivo:** Cadastrar editais de forma centralizada, acompanhar o volume de manifestações de interesse e otimizar a comunicação com os alunos candidatos.
+
+### 5.3. Administrador da Plataforma (Ex: Carlos, responsável pela TI)
+- **Descrição:** Profissional designado pela UNIFOR para administrar os acessos e as configurações administrativas da plataforma HORIZON.
+- **Objetivo:** Garantir que os usuários administrativos tenham acesso adequado às funcionalidades do sistema, mantendo o controle sobre as permissões e contas cadastradas.
 
 ---
 
